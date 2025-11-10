@@ -31,6 +31,8 @@ function mostrarLibros() {
             <p>${libro.año}</p>
             <h3>Autor:</h3>
             <p>${libro.autor}</p>
+            // botón para eliminar:
+            <button onclick="eliminarLibro(${index})">Eliminar</button>
             <hr>`;
         //Agrega la card al contenedor:
         contenedor.appendChild(card);
@@ -54,7 +56,7 @@ form.addEventListener("submit", function (e) {
     libros.push(libro);
 
     //Se guarda en local storage
-    guardarLocalStorage();
+    localStorage.setItem("libros", JSON.stringify(libros));
 
     //Se actualiza el listado de objetos:
     mostrarLibros();
@@ -68,14 +70,8 @@ function eliminarLibro(i) {
      //Elimina 1 elemento desde la posición i
     libros.splice(i, 1);
     //Guarda el array en el local storage
-    guardarLocalStorage();
+    localStorage.setItem("libros", JSON.stringify(libros));
     //Actualiza el listado de objetos
     mostrarLibros();
 }
 
-// Guardar en LocalStorage
-function guardarLocalStorage() {
-    //Convierte el array de objetos a JSON
-    //Luego lo guarda en el local storage
-    localStorage.setItem("libros", JSON.stringify(libros));
-}
