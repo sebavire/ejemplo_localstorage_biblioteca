@@ -11,18 +11,22 @@
     <h1>Biblioteca</h1>
 
     <!-- Formulario para agregar libros -->
-    <form id="formLibro">
+    <form id="formLibro" class="formulario_registro">
         <input type="text" id="titulo" placeholder="Título" required>
         <input type="text" id="autor" placeholder="Autor" required>
         <input type="number" id="año" placeholder="Año" required>
         <button type="submit">Guaradr Libro</button>
+        <button type="button" id="cancelarEdicion">Cancelar</button>
     </form>
 
     <h2>Listado de Libros</h2>
     <div id="contenedorLibros">
         <!-- espacio para mostrar los libros registrados -->
     </div>
+
+   
     <!-- archivo javascript: -->
     <script src="libros.js"></script>
 </body>
+
 </html>
