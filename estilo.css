@@ -1,0 +1,30 @@
+body{
+    /* Fuente para toda la pagina: */
+    font-family: sans-serif;
+}
+
+.formulario_registro{
+    /* Ancho del formulario: */
+    width: 50%;
+    /* Centrar en la pantalla: */
+    margin: auto;
+    /* Organización de los componentes: */
+    display: flex;
+    /* Organizar elementos en columna: */
+    flex-direction: column;
+    /* Separación entre elementos: */
+    gap: 10px;
+    /* Espacio entre componentes y el borde: */
+    padding: 20px;
+
+    /* Borde: */
+    border-style: solid;
+    /* Redondeado de esquinas: */
+    border-radius: 15px;
+
+    /* Color de fondo: */
+    background-color: rgb(24, 114, 250);
+}
+
+
+
